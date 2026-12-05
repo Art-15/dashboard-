@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Documentos y archivos que no forman parte del dashboard
+*.docx
+*.xlsx
+*.pdf
+generar_informe.py
+amortizacion.py
+
+# Sistema
+.DS_Store
+Thumbs.db
